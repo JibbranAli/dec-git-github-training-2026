@@ -1,10 +1,38 @@
 <!DOCTYPE html>
-<link rel="stylesheet" href="style.css">
-<h1>LINUX World!</h1>
-<p>Welcome to linux world.</p>
-<ul>
-  <li>Linux</li>
-  <li>Github </li>
-  <li>DevOps</li>
-</ul>
-<button>Explore Courses</button>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER PULSE // Kinetic Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="hud">
+      <div class="stat">SCORE: <span id="score">0</span></div>
+      <div class="stat">COMBO: <span id="combo">x1</span></div>
+      <div class="stat">BEST: <span id="best">0</span></div>
+    </div>
+
+    <div id="energy-bar-container">
+      <div id="energy-label">PHASE SHIFT (HOLD SPACE / CLICK)</div>
+      <div id="energy-bar"><div id="energy-fill"></div></div>
+    </div>
+
+    <canvas id="pulseCanvas"></canvas>
+
+    <div id="menu-overlay">
+      <h1 id="menu-title">CYBER PULSE</h1>
+      <p id="menu-desc">
+        Move with <b>Mouse</b> or <b>A / D / Arrows</b>.<br>
+        Collect <b>White Cores</b> for combos • Dodge <b>Red Gates</b>.<br>
+        Hold <b>Click</b> or <b>Spacebar</b> for Slow-Mo Phase Shift.
+      </p>
+      <div id="final-stats" class="hidden"></div>
+      <button id="play-btn">ENGAGE CORE</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
